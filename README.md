@@ -165,4 +165,4 @@ Developed as a professional tool for subtitle automation and multilingual conten
 
 Developer: José Galindo
 
-Website: GABRIELS.WORK
+
